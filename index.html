@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🧠 Memory Game</h1>
+
+    <div id="explanation">
+      <p>
+        Welcome to the Memory Game! <br /><br />You will be shown a sequence of
+        images briefly. <br />Your task is to remember the order of the images
+        and type them in correctly.
+      </p>
+      <p>Instructions:</p>
+      <ol>
+        <li>Click "Start Game" to begin.</li>
+        <li>Memorize the sequence of images displayed.</li>
+        <li>Type the names of the images in order, separated by spaces.</li>
+        <li>Click "Submit" to check your answer.</li>
+      </ol>
+
+      <button id="startBtn" class="btn">Start Game</button>
+    </div>
+
+    <div id="game">
+      <div id="card-container">
+        <div id="image-container"></div>
+        <div id="name-container"></div>
+      </div>
+
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Exemple: apple banana"
+        class="userZone"
+      />
+      <button id="submitBtn" class="userZone">Submit</button>
+    </div>
+
+    <p id="status"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
